@@ -20,3 +20,16 @@ public class HolaMundo {
 
 7-seguido a esto se ejecutara y debido a que el mensaje unicamente imprime un hola mundo lo veras en la terminal.
 
+
+# Pasos para crear un repositorio
+
+1-para esto debemos tener una cuenta ya creada en caso de no tenerla crearla.
+
+2-entra al icono del perfil donde veras "repositorios" esto puede variar segun el lenguaje en el que lo tengas, y en el selecciona "nuevo".
+
+3-agrega nombre y descripcion a tu repositorio
+
+4-selecciona el boton crear repositorio
+
+
+
